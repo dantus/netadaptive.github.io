@@ -5,7 +5,7 @@ a{color:var(--green-dark);text-decoration:none}
 a:hover{color:var(--green)}
 h1,h2,p,div{margin:0}
 
-.nav{display:flex;align-items:center;justify-content:space-between;padding:0 64px;height:76px;background:#ffffff;border-bottom:1px solid var(--hairline)}
+.nav{display:flex;align-items:center;justify-content:space-between;padding:0 64px;height:76px;background:#ffffff;border-bottom:1px solid var(--hairline);position:fixed;top:0;left:0;right:0;z-index:100}
 .logo{font-size:20px;font-weight:700;letter-spacing:-0.3px;text-transform:uppercase}
 .logo .net{color:var(--ink)}
 .logo .adaptive{color:#2fb8e6}
@@ -21,7 +21,7 @@ h1,h2,p,div{margin:0}
 .section-inner{max-width:1312px;margin:0 auto}
 .eyebrow{font-size:11px;font-weight:600;letter-spacing:1px;text-transform:uppercase;color:var(--green-dark);margin-bottom:20px}
 
-.hero{display:grid;grid-template-columns:1.1fr 0.9fr;gap:64px;align-items:center}
+.hero{display:grid;grid-template-columns:1.1fr 0.9fr;gap:64px;align-items:center;padding-top:calc(96px + 76px) !important}
 .hero h1{font-size:56px;font-weight:500;line-height:1.15;letter-spacing:-1px;margin-bottom:24px}
 .hero p{font-size:18px;line-height:1.5;color:var(--slate);margin-bottom:32px}
 .hero-actions{display:flex;gap:16px}
